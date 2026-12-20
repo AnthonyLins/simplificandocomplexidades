@@ -30,3 +30,6 @@ Em registro.br > Domínios > simplificandocomplexidades.com.br > DNS > "Editar z
 | CNAME | www  | anthonylins.github.io |
 
 A propagação leva de minutos a algumas horas. Depois, em Settings > Pages do repositório, marque "Enforce HTTPS".
+
+## Versão em inglês
+`en/index.html` é o site em inglês (mesmo visual; imagens em `../img/`). A errata em inglês fica na lista `errata` desse arquivo, com `livro:'statistics'` ou `'math-ai'`. Ao mudar textos em português, lembre de ajustar o inglês também.
