@@ -33,3 +33,6 @@ A propagação leva de minutos a algumas horas. Depois, em Settings > Pages do r
 
 ## Versão em inglês
 `en/index.html` é o site em inglês (mesmo visual; imagens em `../img/`). A errata em inglês fica na lista `errata` desse arquivo, com `livro:'statistics'` ou `'math-ai'`. Ao mudar textos em português, lembre de ajustar o inglês também.
+
+## Google
+`sitemap.xml` (páginas PT e EN, com hreflang) e `robots.txt` (aponta para o sitemap). Cada página tem descrição e dados estruturados do livro (JSON-LD). Ao incluir um livro novo, atualize o `lastmod` do sitemap e o JSON-LD.
